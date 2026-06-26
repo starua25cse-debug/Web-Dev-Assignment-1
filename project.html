@@ -1,0 +1,721 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <link rel="stylesheet" href="project_style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg custom-navbar navbar-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <img src="project/logo.png" alt="Logo" class="navbar-logo" />
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-center">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#portfolio">Portfolio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="btn resume-btn" href="#" download
+                >Resume <i class="bi bi-download"></i
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section id="home" class="hero-section d-flex align-items-center">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 hero-text text-center text-lg-start">
+            <h5 class="text-cyan">WELCOME TO MY PORTFOLIO</h5>
+            <h1>Hi, I'm <span class="text-cyan">Susmoy Tarua</span></h1>
+            <h2>Professional Web Developer || Programmer</h2>
+
+            <p class="text-bright">
+              I create responsive and user-friendly websites using modern web
+              technologies.
+            </p>
+
+            <div
+              class="social-icons d-flex justify-content-center justify-content-lg-start gap-3 my-4"
+            >
+              <a href="https://github.com" target="_blank" class="social-link">
+                <i class="bi bi-github"></i>
+              </a>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                class="social-link"
+              >
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a
+                href="https://facebook.com"
+                target="_blank"
+                class="social-link"
+              >
+                <i class="bi bi-facebook"></i>
+              </a>
+            </div>
+
+            <a href="#portfolio" class="btn btn-outline-cyan mt-2"
+              >View My Work</a
+            >
+          </div>
+
+          <div class="col-lg-6 text-center mt-5 mt-lg-0">
+            <img
+              src="project/WhatsApp Image 2025-06-30 at 20.40.06_41b99b3f.jpg"
+              alt="Profile"
+              class="hero-img img-fluid"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills-section padding-y">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title">
+            My <span class="text-cyan">Skills</span>
+          </h2>
+          <p class="text-bright">
+            Here are some of the technologies I'm proficient in
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4 col-sm-6">
+            <div class="skill-card text-center">
+              <i class="bi bi-code-slash skill-icon"></i>
+              <h3>HTML & CSS</h3>
+              <p class="text-bright">Structure and Styling</p>
+            </div>
+          </div>
+          <div class="col-md-4 col-sm-6">
+            <div class="skill-card text-center">
+              <i class="bi bi-bootstrap skill-icon"></i>
+              <h3>Bootstrap</h3>
+              <p class="text-bright">Responsive Framework</p>
+            </div>
+          </div>
+          <div class="col-md-4 col-sm-6">
+            <div class="skill-card text-center">
+              <i class="bi bi-braces skill-icon"></i>
+              <h3>JavaScript</h3>
+              <p class="text-bright">Dynamic Functionality</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="portfolio-section padding-y">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title">
+            <span class="text-cyan">Portfolio</span>
+          </h2>
+          <p class="text-bright">Here are some of my recent projects</p>
+        </div>
+
+        <div class="d-flex flex-column gap-5">
+          <div
+            class="row align-items-center bg-card-custom p-4 rounded-4 b-border"
+          >
+            <div class="col-lg-6">
+              <div
+                id="carouselProject1"
+                class="carousel slide"
+                data-bs-ride="carousel"
+              >
+                <div class="carousel-indicators">
+                  <button
+                    type="button"
+                    data-bs-target="#carouselProject1"
+                    data-bs-slide-to="0"
+                    class="active"
+                  ></button>
+                  <button
+                    type="button"
+                    data-bs-target="#carouselProject1"
+                    data-bs-slide-to="1"
+                  ></button>
+                  <button
+                    type="button"
+                    data-bs-target="#carouselProject1"
+                    data-bs-slide-to="2"
+                  ></button>
+                </div>
+                <div class="carousel-inner rounded-3">
+                  <div class="carousel-item active">
+                    <img
+                      src="project/ba7f1fb1-ab11-4026-97a7-c5e0a633f718-cover.png"
+                      class="d-block w-100 project-img"
+                      alt="Project 1 Slide 1"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="project/741a0c2f8e26364f2683e6144ae2f61b264a31bd.png"
+                      class="d-block w-100 project-img"
+                      alt="Project 1 Slide 2"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="project/business-hand-drawn-e-commerce-landing-page_23-2149600513.avif"
+                      class="d-block w-100 project-img"
+                      alt="Project 1 Slide 3"
+                    />
+                  </div>
+                </div>
+                <button
+                  class="carousel-control-prev"
+                  type="button"
+                  data-bs-target="#carouselProject1"
+                  data-bs-slide="prev"
+                >
+                  <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button
+                  class="carousel-control-next"
+                  type="button"
+                  data-bs-target="#carouselProject1"
+                  data-bs-slide="next"
+                >
+                  <span class="carousel-control-next-icon"></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col-lg-6 mt-4 mt-lg-0 ps-lg-5">
+              <div class="d-flex justify-content-between align-items-start">
+                <div>
+                  <h3 class="text-cyan mb-2">E-Commerce Website</h3>
+                  <span class="badge bg-secondary mb-3"
+                    >HTML | CSS | Bootstrap | JS</span
+                  >
+                </div>
+                <a
+                  href="https://www.wikipedia.org"
+                  target="_blank"
+                  class="visit-icon-btn"
+                  title="Live Preview"
+                >
+                  <i class="bi bi-box-arrow-up-right"></i>
+                </a>
+              </div>
+              <p class="text-bright">
+                This is a modern e-commerce website built with Bootstrap. It
+                features a stunning responsive homepage, product filtering
+                system, cart management, and an attractive user interface (UI).
+                The website is fully optimized for all devices.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="row align-items-center bg-card-custom p-4 rounded-4 b-border"
+          >
+            <div class="col-lg-6">
+              <div
+                id="carouselProject2"
+                class="carousel slide"
+                data-bs-ride="carousel"
+              >
+                <div class="carousel-indicators">
+                  <button
+                    type="button"
+                    data-bs-target="#carouselProject2"
+                    data-bs-slide-to="0"
+                    class="active"
+                  ></button>
+                  <button
+                    type="button"
+                    data-bs-target="#carouselProject2"
+                    data-bs-slide-to="1"
+                  ></button>
+                </div>
+                <div class="carousel-inner rounded-3">
+                  <div class="carousel-item active">
+                    <img
+                      src="project/images.jpg"
+                      class="d-block w-100 project-img"
+                      alt="Project 2 Slide 1"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="project/images (1).jpg"
+                      class="d-block w-100 project-img"
+                      alt="Project 2 Slide 2"
+                    />
+                  </div>
+                </div>
+                <button
+                  class="carousel-control-prev"
+                  type="button"
+                  data-bs-target="#carouselProject2"
+                  data-bs-slide="prev"
+                >
+                  <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button
+                  class="carousel-control-next"
+                  type="button"
+                  data-bs-target="#carouselProject2"
+                  data-bs-slide="next"
+                >
+                  <span class="carousel-control-next-icon"></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col-lg-6 mt-4 mt-lg-0 ps-lg-5">
+              <div class="d-flex justify-content-between align-items-start">
+                <div>
+                  <h3 class="text-cyan mb-2">Agency Portfolio</h3>
+                  <span class="badge bg-secondary mb-3">Bootstrap | UI/UX</span>
+                </div>
+                <a
+                  href="https://www.google.com"
+                  target="_blank"
+                  class="visit-icon-btn"
+                  title="Live Preview"
+                >
+                  <i class="bi bi-box-arrow-up-right"></i>
+                </a>
+              </div>
+              <p class="text-bright">
+                A clean and modern landing page designed for digital business
+                agencies. It includes a services list for clients, an attractive
+                portfolio grid, team member introductions, and a functional
+                contact form.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="row align-items-center bg-card-custom p-4 rounded-4 b-border"
+          >
+            <div class="col-lg-6">
+              <div
+                id="carouselProject3"
+                class="carousel slide"
+                data-bs-ride="carousel"
+              >
+                <div class="carousel-indicators">
+                  <button
+                    type="button"
+                    data-bs-target="#carouselProject3"
+                    data-bs-slide-to="0"
+                    class="active"
+                  ></button>
+                  <button
+                    type="button"
+                    data-bs-target="#carouselProject3"
+                    data-bs-slide-to="1"
+                  ></button>
+                </div>
+                <div class="carousel-inner rounded-3">
+                  <div class="carousel-item active">
+                    <img
+                      src="project/original-6e66c60b519ce498109b1153cf566f2b.webp"
+                      class="d-block w-100 project-img"
+                      alt="Project 3 Slide 1"
+                    />
+                  </div>
+                  <div class="carousel-item">
+                    <img
+                      src="project/dashboard-example-applify.png"
+                      class="d-block w-100 project-img"
+                      alt="Project 3 Slide 2"
+                    />
+                  </div>
+                </div>
+                <button
+                  class="carousel-control-prev"
+                  type="button"
+                  data-bs-target="#carouselProject3"
+                  data-bs-slide="prev"
+                >
+                  <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button
+                  class="carousel-control-next"
+                  type="button"
+                  data-bs-target="#carouselProject3"
+                  data-bs-slide="next"
+                >
+                  <span class="carousel-control-next-icon"></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col-lg-6 mt-4 mt-lg-0 ps-lg-5">
+              <div class="d-flex justify-content-between align-items-start">
+                <div>
+                  <h3 class="text-cyan mb-2">Dashboard UI</h3>
+                  <span class="badge bg-secondary mb-3"
+                    >JavaScript | Bootstrap 5</span
+                  >
+                </div>
+                <a
+                  href="https://www.wikipedia.org"
+                  target="_blank"
+                  class="visit-icon-btn"
+                  title="Live Preview"
+                >
+                  <i class="bi bi-box-arrow-up-right"></i>
+                </a>
+              </div>
+              <p class="text-bright">
+                An admin dashboard interface designed for data control and user
+                analytics. It features comprehensive charts, responsive data
+                tables, a custom notification bar, and integrated dark/light
+                mode toggle elements.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="experience-section padding-y">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title">
+            My <span class="text-cyan">Experience</span>
+          </h2>
+          <p class="text-bright">
+            A timeline of my professional journey and career history
+          </p>
+        </div>
+
+        <div class="custom-timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div
+              class="row bg-card-custom p-4 rounded-4 b-border align-items-center m-0"
+            >
+              <div class="col-lg-4 border-end-lg">
+                <h4 class="text-cyan mb-1">Senior Web Developer</h4>
+                <h5 class="text-white mb-2">Tech Solutions Inc.</h5>
+                <span class="badge bg-secondary">2024 - Present</span>
+              </div>
+              <div class="col-lg-8 mt-3 mt-lg-0 ps-lg-4">
+                <p class="text-bright mb-0">
+                  Leading a team of front-end developers to create scalable web
+                  applications. Optimized website performance by 40% and
+                  integrated complex REST APIs using modern JavaScript
+                  frameworks and Bootstrap 5.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div
+              class="row bg-card-custom p-4 rounded-4 b-border align-items-center m-0"
+            >
+              <div class="col-lg-4 border-end-lg">
+                <h4 class="text-cyan mb-1">Junior Web Developer</h4>
+                <h5 class="text-white mb-2">WebCraft Agency</h5>
+                <span class="badge bg-secondary">2022 - 2024</span>
+              </div>
+              <div class="col-lg-8 mt-3 mt-lg-0 ps-lg-4">
+                <p class="text-bright mb-0">
+                  Developed and maintained over 20+ responsive business websites
+                  and e-commerce platforms. Worked closely with UI/UX designers
+                  to translate Figma mockups into clean, semantic HTML, CSS, and
+                  Bootstrap layouts.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div
+              class="row bg-card-custom p-4 rounded-4 b-border align-items-center m-0"
+            >
+              <div class="col-lg-4 border-end-lg">
+                <h4 class="text-cyan mb-1">Web Developer Intern</h4>
+                <h5 class="text-white mb-2">SoftIT Studio</h5>
+                <span class="badge bg-secondary">2021 - 2022</span>
+              </div>
+              <div class="col-lg-8 mt-3 mt-lg-0 ps-lg-4">
+                <p class="text-bright mb-0">
+                  Assisted senior developers in writing clean code, fixing
+                  cross-browser compatibility bugs, and implementing fluid
+                  responsive grids. Learned advanced JavaScript workflows and
+                  collaborative version control using Git/GitHub.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="expertise-tags-section padding-y">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div class="bg-card-custom p-4 p-md-5 rounded-4 b-border h-100">
+              <h3 class="text-white mb-4 fw-bold">
+                <i class="bi bi-cpu-fill text-cyan me-2"></i>My Tech Stack
+              </h3>
+
+              <div class="mb-4">
+                <h5 class="text-cyan mb-2">Core Expertise</h5>
+                <div class="tags">
+                  <span>React.js</span><span>JavaScript</span
+                  ><span>Node.js</span><span>Firebase</span>
+                  <span>Express.js</span><span>HTML</span><span>Bootstrap</span
+                  ><span>MongoDB</span> <span>C</span><span>C++</span
+                  ><span>Python</span>
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <h5 class="text-cyan mb-2">Comfortable</h5>
+                <div class="tags">
+                  <span>React</span><span>Node.js</span><span>MongoDB</span>
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <h5 class="text-cyan mb-2">Familiar</h5>
+                <div class="tags"><span>Python</span><span>Django</span></div>
+              </div>
+
+              <div>
+                <h5 class="text-cyan mb-2">Tools</h5>
+                <div class="tags">
+                  <span>Git</span><span>Figma</span><span>VS Code</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div
+              class="bg-card-custom p-4 p-md-5 rounded-4 b-border h-100 d-flex flex-column justify-content-between"
+            >
+              <div>
+                <h3 class="text-white mb-4 fw-bold">
+                  <i class="bi bi-mortarboard-fill text-cyan me-2"></i>Education
+                </h3>
+
+                <div class="education-box p-4 rounded-3 mb-3">
+                  <span class="badge bg-cyan-light text-cyan mb-2"
+                    >B.Sc. in Computer Science</span
+                  >
+                  <h4 class="text-white h5 mb-2 fw-semibold">
+                    University of Barishal
+                  </h4>
+                  <p class="text-bright small mb-2">
+                    <i class="bi bi-geo-alt-fill me-1"></i> Barishal, Bangladesh
+                  </p>
+                  <p class="text-bright small mb-0">
+                    <i class="bi bi-calendar3 me-1"></i> Year of Passing: 2024 -
+                    Present
+                  </p>
+                </div>
+
+                <p class="text-bright small mt-3">
+                  Focused on software engineering, data structures, algorithms,
+                  and modern web application architectural design.
+                </p>
+              </div>
+
+              <div class="border-top pt-3 border-secondary-subtle">
+                <span class="text-cyan small fw-semibold"
+                  ><i class="bi bi-award-fill me-1"></i> Academic Continuous
+                  Learner</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="contact-cta-section padding-b">
+      <div class="container">
+        <div
+          class="row align-items-center bg-card-custom p-5 rounded-4 b-border"
+        >
+          <div class="col-lg-7">
+            <h2 class="cta-heading text-white fw-bold">
+              Let's work together on your next project
+            </h2>
+          </div>
+          <div class="col-lg-5 mt-4 mt-lg-0 ps-lg-5">
+            <p class="text-bright mb-4">
+              I am available for freelance projects and full-time opportunities.
+              Let's create something amazing and functional together.
+            </p>
+            <a href="#contact" class="btn btn-outline-cyan px-4 py-2">
+              Get In Touch <i class="bi bi-arrow-right ms-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section padding-b">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title">
+            Contact <span class="text-cyan">Me</span>
+          </h2>
+          <p class="text-bright">
+            Feel free to reach out for collaborations, projects, or just a
+            friendly hello!
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <div class="d-flex flex-column gap-3">
+              <div
+                class="contact-info-card p-4 rounded-4 bg-card-custom b-border d-flex align-items-center gap-4"
+              >
+                <div class="contact-icon-box text-cyan">
+                  <i class="bi bi-envelope-open"></i>
+                </div>
+                <div>
+                  <h5 class="mb-1 text-white">Email Me</h5>
+                  <p class="mb-0 text-bright">abc@gmail.com</p>
+                </div>
+              </div>
+
+              <div
+                class="contact-info-card p-4 rounded-4 bg-card-custom b-border d-flex align-items-center gap-4"
+              >
+                <div class="contact-icon-box text-cyan">
+                  <i class="bi bi-geo-alt"></i>
+                </div>
+                <div>
+                  <h5 class="mb-1 text-white">Location</h5>
+                  <p class="mb-0 text-bright">Barishal, Bangladesh</p>
+                </div>
+              </div>
+
+              <div
+                class="contact-info-card p-4 rounded-4 bg-card-custom b-border d-flex align-items-center gap-4"
+              >
+                <div class="contact-icon-box text-cyan">
+                  <i class="bi bi-chat-dots"></i>
+                </div>
+                <div>
+                  <h5 class="mb-1 text-white">Socials</h5>
+                  <p class="mb-0 text-bright">
+                    Available 24/7 on LinkedIn & GitHub
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="bg-card-custom p-4 p-md-5 rounded-4 b-border">
+              <form action="#" method="POST" class="contact-form">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label text-bright">Your Name</label>
+                    <input
+                      type="text"
+                      class="form-control custom-input"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label text-bright">Your Email</label>
+                    <input
+                      type="email"
+                      class="form-control custom-input"
+                      required
+                    />
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label text-bright">Subject</label>
+                    <input
+                      type="text"
+                      class="form-control custom-input"
+                      required
+                    />
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label text-bright">Your Message</label>
+                    <textarea
+                      class="form-control custom-input"
+                      rows="5"
+                      placeholder="Hi Susmoy, I'd love to work with you on..."
+                      required
+                    ></textarea>
+                  </div>
+                  <div class="col-12 mt-4">
+                    <button
+                      type="submit"
+                      class="btn btn-outline-cyan w-100 py-3 font-semibold"
+                    >
+                      Send Message <i class="bi bi-send ms-2"></i>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-section text-center">
+      <div class="container">
+        <p class="mb-0">
+          &copy; 2026 Susmoy Tarua. All Rights Reserved. Designed with
+          <i class="bi bi-heart-fill text-danger"></i>
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
